@@ -52,7 +52,8 @@ My technical decisions are governed by six transversal pillars:
 ## IV. CORE CAPABILITY PORTFOLIO
 
 ### 🟢 ACTIVE DEVELOPMENT
-### 🛡️ 1. THE AUTONOMOUS GATEKEEPER
+### 🛡️ 1. [THE AUTONOMOUS GATEKEEPER](https://github.com/Kossio-01/ue-asset-validator)
+
 A Python-based validation suite for 3D data integrity. This is the primary engine currently under active architectural design, component prototyping, and ecosystem validation.
 
 ---
@@ -71,4 +72,4 @@ A Python-based validation suite for 3D data integrity. This is the primary engin
 ---
 
 ## V. CONTINUOUS IMPROVEMENT (THE LOG)
-This manifesto is a living document, supported by my **Pipeline-Journal**—a transparent record of technical challenges solved, benchmarks conducted, and architectural decisions made. As my experience grows, I aim to expand these systems through research, benchmarking, and long-term architectural improvements.
+This manifesto is a living document, supported by my **[Pipeline-Journal](https://github.com/Kossio-01/pipeline-journal)**—a transparent record of technical challenges solved, benchmarks conducted, and architectural decisions made. As my experience grows, I aim to expand these systems through research, benchmarking, and long-term architectural improvements.
