@@ -1,75 +1,64 @@
+<h1>Sebastiann Vasquez | <small>Aspirant Technical Artist (Shaders & Rendering)</small><br><sup>Version 1.0 — July 2026</sup></h1>
 
----
-<h1>Sebastiann Vasquez | <small>Pipeline Technical Artist</small><br><sup>Version 1.0 — July 2026</sup></h1>
-
-**Automating Creative Workflows • Scaling Production Infrastructure • Securing Data Integrity**
+*Exploring Real-Time Graphics • Learning Shader Development • Studying GPU Optimization Constraints*
 <p align="center">
   <a href="https://skillicons.dev">
- <img src="https://skillicons.dev/icons?i=py,pycharm,unreal" />
+ <img src="https://skillicons.dev/icons?i=py,cpp,unreal" />
   </a>
 </p>
 
----
-
-## 📑 ENGINEERING MANIFESTO: PIPELINE & PRODUCTION INFRASTRUCTURE
+## 📑 ACADEMIC & TECHNICAL MANIFESTO
 
 ### I. MISSION STATEMENT
-I engineer production infrastructure with a primary focus on Video Games, while developing transferable systems applicable to VFX, Industrial Simulation, and Digital Twins. My objective is to bridge the gap between creative ambition and technical execution by treating the production pipeline as a high-performance software product.
+I am a Technical Artist currently building my foundations at the intersection of graphics programming and visual art. My focus is on mastering real-time rendering, vector mathematics, and shader development within Unreal Engine. I am looking to transition my academic knowledge into production environments through junior roles, internships, or collaborative projects.
 
 ---
 
-## II. ARCHITECTURAL PRINCIPLES
-My technical decisions are governed by six transversal pillars:
+## II. LEARNING & DEVELOPMENT PILLARS
+My current studies and personal projects are guided by these six technical focus areas:
 
 | Pillar | Focus | Pillar | Focus |
 | :--- | :--- | :--- | :--- |
-| **🧱 Modularity** | Decoupling tools from specific DCCs for maximum reusability. | **📈 Scalability** | Designing for 10 assets or 10,000 without system degradation. |
-| **👁️ Observability** | If a system isn't monitored, it isn't managed. | **⚡ Automation First** | Every manual workflow is a candidate for automation. |
-| **🛡️ Data Integrity** | Validation at the source; zero-defect ingestion. | **🔄 Reproducibility** | Every automated workflow must be observable and reproducible. |
+| *📐 Vector Math* | Applying linear algebra, dot products, and matrices to visual effects. | *⚡ Performance Basics* | Learning how to read shader instruction counts and identify overdraw. |
+| *🧪 Shader Logic* | Transitioning from node-based material editors to custom HLSL code. | *🎨 Visual Studies* | Experimenting with both stylized (NPR) and physically-based (PBR) rendering. |
+| *⚙️ Engine Internals* | Understanding how data flows from 3D software into the GPU pipeline. | *📚 Continuous Growth* | Documenting my learning process and failures to build solid engineering habits. |
 
 ---
 
-## III. THE STAGES OF TECHNICAL DEPLOYMENT
+## III. CURRENT FOCUS Areas & STUDY PATH
 
-### 🔹 Stage 1: Data Integrity & Validation
-* **The Pipeline:** Building modular Python frameworks for Unit Testing 3D Data.
-* **Future Growth:** Investigating automated auditing systems to calculate the most efficient path for resolving data inconsistencies.
+### 🔹 Stage 1: Material & Shader Foundations
+* *Current Focus:* Writing custom material functions and learning HLSL syntax to create dynamic surfaces (water, stylized foliage, and interactive masks).
+* *Next Step:* Studying vertex displacement and vertex-color blending for environment art.
 
-### 🔹 Stage 2: Procedural Content Infrastructure
-* **The Pipeline:** Building Houdini Digital Assets (HDAs) and PDG (TOPs) networks to automate world-building.
-* **Future Growth:** Optimizing procedural dependency graphs to maximize data throughput across distributed computing cores.
+### 🔹 Stage 2: Technical Art Tools & Scripting
+* *Current Focus:* Using Python within Unreal Engine to automate repetitive artist tasks and enforce basic naming conventions.
+* *Next Step:* Learning how C++ interacts with Unreal's rendering pipeline at a basic level.
 
-### 🔹 Stage 3: Infrastructure & Modern DevOps
-* **The Pipeline:** Automating asset ingestion and deployment via CI/CD pipelines.
-* **Future Growth:** Exploring Containerization (Docker) and USD (Universal Scene Description) to create software-agnostic environments.
-
-### 🔹 Stage 4: Strategic Observability
-* **The Pipeline:** Building the "Pipeline Observatory"—a real-time data dashboard for infrastructure metrics.
-* **Future Growth:** Benchmarking tool performance to drive long-term technical strategy and predict bottlenecks.
+### 🔹 Stage 3: Introduction to Optimization
+* *Current Focus:* Learning how to use basic profiling tools (Unreal Insights, Shader Complexity view) to find expensive materials.
+* *Next Step:* Understanding draw calls, texture budgeting, and the impact of transparency on performance.
 
 ---
 
-## IV. CORE CAPABILITY PORTFOLIO
+## IV. PROJECT SHOWCASE & LABS
 
-### 🟢 ACTIVE DEVELOPMENT
-### 🛡️ 1. [THE AUTONOMOUS GATEKEEPER](https://github.com/Kossio-01/ue-asset-validator)
+### 🟢 ACTIVE REPOSITORY
+### 🧪 1. [THE SHADER & MATH LAB](https://github.com)
 
-A Python-based validation suite for 3D data integrity. This is the primary engine currently under active architectural design, component prototyping, and ecosystem validation.
-
----
-
-### ⏳ FUTURE ROADMAP (PLANNED BACKLOG)
-
-> ### 🏭 2. THE DISTRIBUTED FACTORY
-> A PDG system for parallelized data processing and procedural generation.
-
-> ### 🖥️ 3. THE CLOUD-TOOL DASHBOARD
-> A custom UI infrastructure for distributed tool deployment.
-
-> ### 📊 4. THE PIPELINE OBSERVATORY
-> A telemetry dashboard for production data-mining and performance benchmarking.
+A learning repository dedicated to math-driven material experiments in Unreal Engine. This project documents my journey from standard node graphs to custom HLSL scripts, showcasing technical breakthroughs and visual breakdowns.
 
 ---
 
-## V. CONTINUOUS IMPROVEMENT (THE LOG)
-This manifesto is a living document, supported by my **[Pipeline-Journal](https://github.com/Kossio-01/pipeline-journal)**—a transparent record of technical challenges solved, benchmarks conducted, and architectural decisions made. As my experience grows, I aim to expand these systems through research, benchmarking, and long-term architectural improvements.
+### ⏳ STUDY BACKLOG (PLANNED PROJECTS)
+
+> ### 🌊 2. DYNAMIC WATER WORKSHOP
+> A study project focused on vertex-displacement waves, depth-based opacity, and foam simulation.
+
+> ### 🎨 3. STYLIZED LIGHTING EXPERIMENTS
+> A repository exploring anime-style cel-shading through custom post-process materials.
+
+---
+
+## V. THE LEARNING LOG
+This profile is a living document of my growth, supported by my *[Rendering-Journal](https://github.com)*—a transparent log where I break down the math problems I solve, the rendering bugs I fix, and the tutorials I analyze. My goal is to build an open, verifiable track record of my technical progress.
