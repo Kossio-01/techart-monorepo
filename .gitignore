@@ -1,0 +1,21 @@
+# Unreal Engine Temporales
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+AudioCache/
+Collections/
+*.uproject.user
+*.log
+*.physx
+*.pdf
+
+# Visual Studio Temporales
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
